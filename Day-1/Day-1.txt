@@ -1,0 +1,3 @@
+What is python?
+why do we choose python over other languages?
+Features of python?
